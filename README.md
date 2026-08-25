@@ -4,7 +4,7 @@
 
 Monitor Google News on any topic, brand, or keyword and get back structured rows (title, source, link, date) ready for an AI agent, an alert, or a report. No paid news API, no key to manage.
 
-**Run it:** https://apify.com/george.the.developer/google-news-monitor
+**Run it:** https://apify.com/george.the.developer/google-news-monitor?fpr=bbquoh
 
 ## Fresh news on any topic in 10 minutes
 1. Give it a query, a brand, a competitor, a keyword.
@@ -21,4 +21,4 @@ Ask your agent for the latest on a company and it runs the actor, reads the rows
 PR and brand monitoring, market research agents, competitor trackers, and AI agents that need a live window into the news.
 
 ---
-Built by George. More tools: https://apify.com/george.the.developer
+Built by George. More tools: https://apify.com/george.the.developer?fpr=bbquoh
